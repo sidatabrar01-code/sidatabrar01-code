@@ -9,7 +9,23 @@ Building intelligent applications that solve real-world problems.
 </p>
 
 ---
-
+<p align="center">
+  <a href="https://www.linkedin.com/feed/update/urn:li:activity:7503146168743280640/">
+    <img src="https://img.shields.io/badge/LinkedIn_Post-0A66C2?style=for-the-badge" alt="LinkedIn Post"/>
+  </a>
+  <a href="mailto:sidatabrar01@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://coursera.org/share/02fd57a54e0f63854d61e933cdb79b69">
+    <img src="https://img.shields.io/badge/IBM_Certification-0056D2?style=for-the-badge&logo=coursera&logoColor=white" alt="IBM Certification"/>
+  </a>
+  <a href="https://ai-virtual-trainer-8651f.web.app/">
+    <img src="https://img.shields.io/badge/Live_Project-00875A?style=for-the-badge&logo=firebase&logoColor=white" alt="Live Project"/>
+  </a>
+  <a href="https://github.com/sidatabrar01-code">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 ## 👨‍💻 About Me
 
 - 🎓 Final-year Engineering Student at Ghousia Engineering College
@@ -73,7 +89,7 @@ covering practical data science and machine learning.
 - Data Science Methodology
 - Applied Data Science Capstone
 - Generative AI for Data Science
-
+[![Verify Certificate](https://img.shields.io/badge/Verify_Certificate-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/share/02fd57a54e0f63854d61e933cdb79b69)
 ---
 ## 🚀 Featured Projects
 
