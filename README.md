@@ -52,7 +52,29 @@ Building intelligent applications that solve real-world problems.
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ---
+## 🎓 Professional Certifications
 
+### IBM Data Science Professional Certificate
+
+![IBM](https://img.shields.io/badge/IBM-Data_Science-052FAD?style=for-the-badge)
+![Coursera](https://img.shields.io/badge/Coursera-Certified-0056D2?style=for-the-badge&logo=coursera&logoColor=white)
+
+**Issued by IBM through Coursera | September 2026**
+
+Successfully completed a 12-course professional certification
+covering practical data science and machine learning.
+
+**Skills acquired**
+
+- Python for Data Science
+- SQL and Relational Databases
+- Data Analysis and Visualization
+- Machine Learning with Python
+- Data Science Methodology
+- Applied Data Science Capstone
+- Generative AI for Data Science
+
+---
 ## 🚀 Featured Projects
 
 ### 🏋️ AI Virtual Trainer
