@@ -12,7 +12,7 @@ Building intelligent applications that solve real-world problems.
 <p align="center">
   <a href="https://www.linkedin.com/in/sidat-abrar-idrish-06026225a/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/>
-</a>">
+</a>
     <img src="https://img.shields.io/badge/LinkedIn_Post-0A66C2?style=for-the-badge" alt="LinkedIn Post"/>
   </a>
   <a href="mailto:sidatabrar01@gmail.com">
